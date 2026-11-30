@@ -1,147 +1,56 @@
+# 👋 Hi, I'm 白帆 (bakboem) · NoMagic
 
+Indie Game Developer · Solo Founder of SENK · based in Korea
 
-
-
-# 👋 Hi, I’m 白帆 (bakboem)
-
-System Builder · Solo Founder  
-AI-Orchestrated Software Architect based in Korea.
-
-I no longer define myself as a “full-stack engineer.”
-
-I design systems that enforce boundaries —  
-and I use AI agents to build, test, and stress them.
-
-I don’t write most of the execution code anymore.  
-I design the structure, freeze the invariants, and let autonomous tooling implement within those constraints.
+I'm building games now.  
+One person, an AI-orchestrated art and code pipeline, and a lot of devlogs.
 
 ---
 
+## 🎮 Current Game — 千甲者 / The Thousand-Plated (천갑자)
 
-<img width="1530" height="1384" alt="图像2026  8  30  上午8 18" src="https://github.com/user-attachments/assets/0b5c116d-f45a-47ab-86d5-0f079683d10b" />
+A 3D action game built solo, targeting **Steam, iOS, Android, Mac and Windows** with one shared set of assets.
 
-
-## 🧭 What I Build
-
-### WorkFit — A Causality-Controlled Matching Engine
-
-https://senk.io
-WorkFit is a real-time matching system built around:
-
-- Time-bounded needs  
-- Deterministic evaluation  
-- Frozen state transitions  
-- Replayable decisions  
-
-It is not feed-based.  
-It is not engagement-driven.
-
-It is a system where:
-
-> A decision must be explainable, auditable, and structurally irreversible.
-
-Core model:
-
-- Unidirectional semantic flow  
-- Matching as the only source of fact  
-- Lifecycle strictly separated from evaluation  
-- Seat limits as frozen truth  
-- Late evidence cannot rewrite history  
-
-Every outcome is:
-
-- Inspectable  
-- Traceable  
-- Non-retroactive  
+- Modular characters: bodies, armor and weapons modeled as separate parts
+- Auto-rigged characters with a reusable animation library
+- AI-generated sound effects, ambience and music
+- Devlog: **[senk.dev](https://senk.dev)** · Updates on X: **[@icebakbum](https://x.com/icebakbum)**
 
 ---
 
-## 🏗 How I Build
+## 🛠 My AI 3D Asset Pipeline
 
-I operate as a one-person system laboratory.
+```
+Concept art (Codex)
+  → Multi-view 3D modeling + auto-rig (Tripo)
+  → Refine & export GLB (Blender)
+  → Animation library (Mixamo) + motion repair
+  → In-game
+Audio: SFX / ambience / BGM (ElevenLabs)
+```
 
-AI agents execute.  
-I define constraints.
-
-My workflow is:
-
-1. Freeze invariants  
-2. Define boundaries  
-3. Split modules  
-4. Orchestrate agents  
-5. Verify causality  
-6. Stress-test failure paths  
-
-AI is not decision authority.  
-It is execution force inside rule fences.
+Every step is scripted so agents can run it end to end.  
+I decide the look, the rules and the quality bar. AI does the repetitive work.
 
 ---
 
-## 🧠 What Defines Me Now
+## 🧠 How I Build
 
-I care less about writing features.  
-I care about:
+I spent years designing deterministic, auditable systems. I now bring that discipline to game development:
 
-- Structural integrity under expansion  
-- Semantic drift prevention  
-- Cross-repo governance  
-- Deterministic pipelines  
-- Failure-first architecture design  
-
-If a system cannot survive adversarial questioning,  
-it is not finished.
+- Freeze the rules first, then let AI agents implement inside them
+- Automate the asset pipeline instead of hand-crafting every file
+- Ship small, write devlogs, and iterate in public
 
 ---
 
-## 🏗 Infrastructure Philosophy (Current State)
+## 🏗 Also Built
 
-- Deterministic builds  
-- No silent mutation  
-- Lifecycle immutability  
-- Deployment reproducibility  
-- Observability separated from business plane  
-- Single source of truth for evaluation  
-
-Production ≈ Local  
-Rules > Code  
-Structure > Velocity  
+**[WorkFit](https://senk.io)**: a real-time job-matching platform with deterministic, replayable decisions, built and run solo on AWS.
 
 ---
 
-## 🤖 AI Usage Model
+## 📫 Find Me
 
-AI agents:
-
-- Implement tasks  
-- Run tests  
-- Generate diffs  
-- Stress boundary assumptions  
-
-But:
-
-- They do not define business invariants  
-- They do not alter semantic contracts  
-- They do not bypass lifecycle rules  
-
-I am not coding faster.
-
-I am designing systems that remain stable while being coded by machines.
-
----
-
-## ⚡ Current Identity
-
-I am a System Builder.
-
-I build:
-
-- Controlled-input architectures  
-- Event-driven state machines  
-- Explainable judgment engines  
-- Governance-aware execution frameworks  
-
-WorkFit is not just a product.
-
-It is an experiment in:
-
-> What happens when software decisions must respect causality?
+- Devlog: [senk.dev](https://senk.dev)
+- X: [@icebakbum](https://x.com/icebakbum)
